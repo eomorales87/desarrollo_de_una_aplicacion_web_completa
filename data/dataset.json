@@ -1,0 +1,114 @@
+[
+  {
+    "country": "México",
+    "region": "Latam",
+    "year": 2018,
+    "value": 120,
+    "description": "Datos económicos de México para 2018"
+  },
+  {
+    "country": "México",
+    "region": "Latam",
+    "year": 2019,
+    "value": 135,
+    "description": "Datos económicos de México para 2019"
+  },
+  {
+    "country": "México",
+    "region": "Latam",
+    "year": 2020,
+    "value": 110,
+    "description": "Datos económicos de México para 2020"
+  },
+  {
+    "country": "México",
+    "region": "Latam",
+    "year": 2021,
+    "value": 150,
+    "description": "Datos económicos de México para 2021"
+  },
+  {
+    "country": "Argentina",
+    "region": "Latam",
+    "year": 2018,
+    "value": 80,
+    "description": "Datos económicos de Argentina para 2018"
+  },
+  {
+    "country": "Argentina",
+    "region": "Latam",
+    "year": 2019,
+    "value": 95,
+    "description": "Datos económicos de Argentina para 2019"
+  },
+  {
+    "country": "Argentina",
+    "region": "Latam",
+    "year": 2020,
+    "value": 70,
+    "description": "Datos económicos de Argentina para 2020"
+  },
+  {
+    "country": "Argentina",
+    "region": "Latam",
+    "year": 2021,
+    "value": 100,
+    "description": "Datos económicos de Argentina para 2021"
+  },
+  {
+    "country": "España",
+    "region": "Europa",
+    "year": 2018,
+    "value": 140,
+    "description": "Datos económicos de España para 2018"
+  },
+  {
+    "country": "España",
+    "region": "Europa",
+    "year": 2019,
+    "value": 155,
+    "description": "Datos económicos de España para 2019"
+  },
+  {
+    "country": "España",
+    "region": "Europa",
+    "year": 2020,
+    "value": 130,
+    "description": "Datos económicos de España para 2020"
+  },
+  {
+    "country": "España",
+    "region": "Europa",
+    "year": 2021,
+    "value": 165,
+    "description": "Datos económicos de España para 2021"
+  },
+  {
+    "country": "Francia",
+    "region": "Europa",
+    "year": 2018,
+    "value": 130,
+    "description": "Datos económicos de Francia para 2018"
+  },
+  {
+    "country": "Francia",
+    "region": "Europa",
+    "year": 2019,
+    "value": 145,
+    "description": "Datos económicos de Francia para 2019"
+  },
+  {
+    "country": "Francia",
+    "region": "Europa",
+    "year": 2020,
+    "value": 120,
+    "description": "Datos económicos de Francia para 2020"
+  },
+  {
+    "country": "Francia",
+    "region": "Europa",
+    "year": 2021,
+    "value": 160,
+    "description": "Datos económicos de Francia para 2021"
+  }
+]
